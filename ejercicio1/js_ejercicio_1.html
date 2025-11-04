@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>6 · Temporizador con Inicio, Pausa y Reinicio</title>
+    <title>1 · Cambiador de Color de Fondo</title>
     <!-- He puesto todo los estilos en el html 
      como son ejercicios de JS y HTML, 
      he pensado mejor asi aunque se que la mejor practica 
@@ -28,27 +28,25 @@
   </head>
   <body>
     <header>
-      <a href="./index.html">← Volver</a>
-      <h2>6 · Temporizador con Inicio, Pausa y Reinicio</h2>
+      <a href="./../index.html">← Volver</a>
+      <h2>1 · Cambiador de Color de Fondo</h2>
     </header>
     <main>
       <p><strong>ENUNCIADO</strong></p>
-      <p><strong>Objetivo:</strong> Cronómetro simple hh:mm:ss con iniciar/pausar/reiniciar.</p>
+      <p><strong>Objetivo:</strong> Al hacer clic, cambia el color de fondo a un color aleatorio.</p>
       <div class="card">
         <ol>
-          <li>Muestra inicial: <code>00:00:00</code>.</li>
-          <li>Botones: <code>start</code>, <code>pause</code>, <code>reset</code>.</li>
+          <li>Crea un botón con id <code>btn-color</code>.</li>
+          <li>Genera un color aleatorio y aplícalo.</li>
         </ol>
       </div>
-      <div class="card">
-        <h1 id="timer">00:00:00</h1>
-        <p>
-          <button id="start">Iniciar</button>
-          <button id="pause">Pausar</button>
-          <button id="reset">Reiniciar</button>
-        </p>
+      <div class="grid">
+        <div class="card">
+          <button id="btn-color">Cambiar color</button>
+          <span class="label" id="color-label">#ffffff</span>
+        </div>
       </div>
     </main>
-    <script defer src="./js_ejercicio6.js"></script>
+    <script defer src="./js_ejercicio1.js"></script>
   </body>
 </html>

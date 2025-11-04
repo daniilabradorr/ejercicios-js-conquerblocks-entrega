@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>2 · Contador de Clics</title>
+    <title>5 · Calculadora Sencilla</title>
     <!-- He puesto todo los estilos en el html 
      como son ejercicios de JS y HTML, 
      he pensado mejor asi aunque se que la mejor practica 
@@ -28,26 +28,33 @@
   </head>
   <body>
     <header>
-      <a href="./index.html">← Volver</a>
-      <h2>2 · Contador de Clics</h2>
+      <a href="./../index.html">← Volver</a>
+      <h2>5 · Calculadora Sencilla</h2>
     </header>
     <main>
       <p><strong>ENUNCIADO</strong></p>
-      <p><strong>Objetivo:</strong> Contar cuántas veces se pulsa el botón.</p>
+      <p><strong>Objetivo:</strong> Calcular suma, resta, multiplicación y división con validaciones.</p>
       <div class="card">
         <ol>
-          <li>He añadido un botón con id <code>btn-count</code>.</li>
-          <li>Después he creado un párrafo con id <code>out-count</code> que empieza en “Clics: 0”.</li>
-          <li>En el JS, incrementa un contador y actualiza el DOM al hacer clic.</li>
+          <li>Dos inputs (id <code>a</code> y <code>b</code>).</li>
+          <li>Cuatro botones con <code>data-op</code>: <code>sum</code>, <code>sub</code>, <code>mul</code>, <code>div</code>.</li>
+          <li>Y7 muestro el resultado y valido entradas/división por cero.</li>
         </ol>
       </div>
-      <div class="grid">
-        <div class="card">
-          <p id="out-count">Clics: 0</p>
-          <button id="btn-count">Contar clics</button>
+      <div class="card">
+        <div class="grid">
+          <input id="a" placeholder="Número A" />
+          <input id="b" placeholder="Número B" />
         </div>
+        <p style="margin-top:12px">
+          <button data-op="sum">Sumar</button>
+          <button data-op="sub">Restar</button>
+          <button data-op="mul">Multiplicar</button>
+          <button data-op="div">Dividir</button>
+        </p>
+        <p class="result" id="result">Resultado: —</p>
       </div>
     </main>
-    <script defer src="./js_ejercicio2.js"></script>
+    <script defer src="./js_ejercicio5.js"></script>
   </body>
 </html>

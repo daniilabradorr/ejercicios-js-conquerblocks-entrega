@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>9 · Lista de Tareas con LocalStorage</title>
+    <title>4 · Filtro de Búsqueda en Tiempo Real</title>
     <!-- He puesto todo los estilos en el html 
      como son ejercicios de JS y HTML, 
      he pensado mejor asi aunque se que la mejor practica 
@@ -28,28 +28,31 @@
   </head>
   <body>
     <header>
-      <a href="./index.html">← Volver</a>
-      <h2>9 · Lista de Tareas con LocalStorage</h2>
+      <a href="./../index.html">← Volver</a>
+      <h2>4 · Filtro de Búsqueda en Tiempo Real</h2>
     </header>
     <main>
       <p><strong>ENUNCIADO</strong></p>
-      <p><strong>Objetivo:</strong> Guardar tareas (texto + checkbox) en localStorage, y limpiar completadas.</p>
+      <p><strong>Objetivo:</strong> Filtrar elementos de una lista a medida que escribes.</p>
       <div class="card">
         <ol>
-          <li>Input de nueva tarea (id <code>task-input</code>) y botón “Añadir” (id <code>add-task</code>).</li>
-          <li>Lista (id <code>task-list</code>) que muestre tareas con checkbox.</li>
-          <li>Botón “Limpiar completadas” (id <code>clear-completed</code>).</li>
+          <li>Añadí un <em>input</em> (id <code>search</code>).</li>
+          <li>Creo una lista predefinida.</li>
+          <li>Que al escribir, solo deben quedar visibles los elementos que contengan el texto.</li>
         </ol>
       </div>
       <div class="card">
-        <input id="task-input" placeholder="Nueva tarea..." />
-        <button id="add-task">Añadir</button>
-        <ul id="task-list"></ul>
-        <p style="margin-top:12px">
-          <button id="clear-completed">Limpiar completadas</button>
-        </p>
+        <input id="search" placeholder="Escribe para filtrar... (p.ej. Ga)" />
+        <ul id="list">
+          <li>Perro</li>
+          <li>Gato</li>
+          <li>Pez</li>
+          <li>Canario</li>
+          <li>Hámster</li>
+          <li>Tortuga</li>
+        </ul>
       </div>
     </main>
-    <script defer src="./js_ejercicio9.js"></script>
+    <script defer src="./js_ejercicio4.js"></script>
   </body>
 </html>

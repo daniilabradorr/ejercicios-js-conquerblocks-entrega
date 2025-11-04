@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>1 · Cambiador de Color de Fondo</title>
+    <title>9 · Lista de Tareas con LocalStorage</title>
     <!-- He puesto todo los estilos en el html 
      como son ejercicios de JS y HTML, 
      he pensado mejor asi aunque se que la mejor practica 
@@ -28,25 +28,28 @@
   </head>
   <body>
     <header>
-      <a href="./index.html">← Volver</a>
-      <h2>1 · Cambiador de Color de Fondo</h2>
+      <a href="./../index.html">← Volver</a>
+      <h2>9 · Lista de Tareas con LocalStorage</h2>
     </header>
     <main>
       <p><strong>ENUNCIADO</strong></p>
-      <p><strong>Objetivo:</strong> Al hacer clic, cambia el color de fondo a un color aleatorio.</p>
+      <p><strong>Objetivo:</strong> Guardar tareas (texto + checkbox) en localStorage, y limpiar completadas.</p>
       <div class="card">
         <ol>
-          <li>Crea un botón con id <code>btn-color</code>.</li>
-          <li>Genera un color aleatorio y aplícalo.</li>
+          <li>Input de nueva tarea (id <code>task-input</code>) y botón “Añadir” (id <code>add-task</code>).</li>
+          <li>Lista (id <code>task-list</code>) que muestre tareas con checkbox.</li>
+          <li>Botón “Limpiar completadas” (id <code>clear-completed</code>).</li>
         </ol>
       </div>
-      <div class="grid">
-        <div class="card">
-          <button id="btn-color">Cambiar color</button>
-          <span class="label" id="color-label">#ffffff</span>
-        </div>
+      <div class="card">
+        <input id="task-input" placeholder="Nueva tarea..." />
+        <button id="add-task">Añadir</button>
+        <ul id="task-list"></ul>
+        <p style="margin-top:12px">
+          <button id="clear-completed">Limpiar completadas</button>
+        </p>
       </div>
     </main>
-    <script defer src="./js_ejercicio1.js"></script>
+    <script defer src="./js_ejercicio9.js"></script>
   </body>
 </html>

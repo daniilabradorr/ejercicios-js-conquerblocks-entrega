@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>8 · Contador de Palabras y Caracteres</title>
+    <title>7 · Generador de Contraseñas Aleatorias</title>
     <!-- He puesto todo los estilos en el html 
      como son ejercicios de JS y HTML, 
      he pensado mejor asi aunque se que la mejor practica 
@@ -28,25 +28,26 @@
   </head>
   <body>
     <header>
-      <a href="./index.html">← Volver</a>
-      <h2>8 · Contador de Palabras y Caracteres</h2>
+      <a href="./../index.html">← Volver</a>
+      <h2>7 · Generador de Contraseñas Aleatorias</h2>
     </header>
     <main>
       <p><strong>ENUNCIADO</strong></p>
-      <p><strong>Objetivo:</strong> Contar en tiempo real palabras y caracteres (sin espacios ni saltos).</p>
+      <p><strong>Objetivo:</strong> Generar contraseñas con letras, números y símbolos.</p>
       <div class="card">
         <ol>
-          <li>Área de texto (id <code>text</code>).</li>
-          <li>Mostrar caracteres (id <code>chars</code>) y palabras (id <code>words</code>).</li>
-          <li>Actualizar en el evento <code>input</code>.</li>
+          <li>Input de longitud (id <code>length</code>).</li>
+          <li>Botón “Generar contraseña” (id <code>generate</code>).</li>
+          <li>Validar longitud mínima de 4.</li>
         </ol>
       </div>
       <div class="card">
-        <textarea id="text" rows="6" placeholder="Escribe tu párrafo aquí..."></textarea>
-        <p>Caracteres (sin espacios): <span class="result" id="chars">0</span></p>
-        <p>Palabras: <span class="result" id="words">0</span></p>
+        <input id="length" type="number" min="4" value="12" />
+        <button id="generate">Generar contraseña</button>
+        <p id="message" class="muted"></p>
+        <p class="result" id="password"></p>
       </div>
     </main>
-    <script defer src="./js_ejercicio8.js"></script>
+    <script defer src="./js_ejercicio7.js"></script>
   </body>
 </html>
