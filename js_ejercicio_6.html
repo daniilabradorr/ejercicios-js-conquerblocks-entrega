@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>6 · Temporizador con Inicio, Pausa y Reinicio</title>
+    <!-- He puesto todo los estilos en el html 
+     como son ejercicios de JS y HTML, 
+     he pensado mejor asi aunque se que la mejor practica 
+     no es esta, sino en un .css -->
+  <style>
+    :root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    body { margin: 32px; line-height: 1.6; max-width: 900px; }
+    a { color: inherit; }
+    header { display:flex; gap: 16px; align-items:center; flex-wrap: wrap; }
+    header a { text-decoration: none; padding: 6px 10px; border: 1px solid #ddd; border-radius: 8px; }
+    main { margin-top: 24px; }
+    button { padding: 8px 12px; border-radius: 8px; border: 1px solid #ddd; cursor: pointer; }
+    input, textarea { padding: 8px 10px; border-radius: 8px; border: 1px solid #ddd; min-width: 240px; }
+    ul { padding-left: 20px; }
+    .muted { color: #666; }
+    .card { border: 1px solid #eee; border-radius: 12px; padding: 16px; margin: 12px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .result { font-weight: 600; }
+    .label { display:inline-block; padding:2px 6px; border:1px dashed #bbb; border-radius:6px; margin-left:8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+
+  </head>
+  <body>
+    <header>
+      <a href="./index.html">← Volver</a>
+      <h2>6 · Temporizador con Inicio, Pausa y Reinicio</h2>
+    </header>
+    <main>
+      <p><strong>ENUNCIADO</strong></p>
+      <p><strong>Objetivo:</strong> Cronómetro simple hh:mm:ss con iniciar/pausar/reiniciar.</p>
+      <div class="card">
+        <ol>
+          <li>Muestra inicial: <code>00:00:00</code>.</li>
+          <li>Botones: <code>start</code>, <code>pause</code>, <code>reset</code>.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h1 id="timer">00:00:00</h1>
+        <p>
+          <button id="start">Iniciar</button>
+          <button id="pause">Pausar</button>
+          <button id="reset">Reiniciar</button>
+        </p>
+      </div>
+    </main>
+    <script defer src="./js_ejercicio6.js"></script>
+  </body>
+</html>

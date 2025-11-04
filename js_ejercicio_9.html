@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>9 · Lista de Tareas con LocalStorage</title>
+    <!-- He puesto todo los estilos en el html 
+     como son ejercicios de JS y HTML, 
+     he pensado mejor asi aunque se que la mejor practica 
+     no es esta, sino en un .css -->
+  <style>
+    :root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    body { margin: 32px; line-height: 1.6; max-width: 900px; }
+    a { color: inherit; }
+    header { display:flex; gap: 16px; align-items:center; flex-wrap: wrap; }
+    header a { text-decoration: none; padding: 6px 10px; border: 1px solid #ddd; border-radius: 8px; }
+    main { margin-top: 24px; }
+    button { padding: 8px 12px; border-radius: 8px; border: 1px solid #ddd; cursor: pointer; }
+    input, textarea { padding: 8px 10px; border-radius: 8px; border: 1px solid #ddd; min-width: 240px; }
+    ul { padding-left: 20px; }
+    .muted { color: #666; }
+    .card { border: 1px solid #eee; border-radius: 12px; padding: 16px; margin: 12px 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .result { font-weight: 600; }
+    .label { display:inline-block; padding:2px 6px; border:1px dashed #bbb; border-radius:6px; margin-left:8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+
+  </head>
+  <body>
+    <header>
+      <a href="./index.html">← Volver</a>
+      <h2>9 · Lista de Tareas con LocalStorage</h2>
+    </header>
+    <main>
+      <p><strong>ENUNCIADO</strong></p>
+      <p><strong>Objetivo:</strong> Guardar tareas (texto + checkbox) en localStorage, y limpiar completadas.</p>
+      <div class="card">
+        <ol>
+          <li>Input de nueva tarea (id <code>task-input</code>) y botón “Añadir” (id <code>add-task</code>).</li>
+          <li>Lista (id <code>task-list</code>) que muestre tareas con checkbox.</li>
+          <li>Botón “Limpiar completadas” (id <code>clear-completed</code>).</li>
+        </ol>
+      </div>
+      <div class="card">
+        <input id="task-input" placeholder="Nueva tarea..." />
+        <button id="add-task">Añadir</button>
+        <ul id="task-list"></ul>
+        <p style="margin-top:12px">
+          <button id="clear-completed">Limpiar completadas</button>
+        </p>
+      </div>
+    </main>
+    <script defer src="./js_ejercicio9.js"></script>
+  </body>
+</html>
